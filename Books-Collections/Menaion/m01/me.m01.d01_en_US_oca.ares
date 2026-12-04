@@ -91,8 +91,8 @@ meVE.LityGlory.text = "Father, grace was shed from your lips, ⁄ and you were a
 meVE.LityBoth.poet = poets_en_US_oca.po.Anatoliou
 meVE.LityBoth.mode = miscellanea_en_US_oca.misc.Mode8
 meVE.LityBoth.melody = ""
-meVE.LityBoth.incipit = "The Savior was willing…"
-meVE.LityBoth.text = "The Savior was willing to be wrapped in swaddling clothes for the sake of mankind! ⁄ He was eight days old, on his Mother’s side, ⁄ but eternal on the side of his Father! ⁄ He did not disdain the circumcision of his flesh. ⁄ Faithful, let us cry to Him: ⁄⁄ You are our God; have mercy on us!"
+meVE.LityBoth.incipit = me.m01.d01_en_US_oca.meVE.Stichera01.incipit
+meVE.LityBoth.text = me.m01.d01_en_US_oca.meVE.Stichera01.text
 
 meVE.Aposticha1.poet = poets_en_US_oca.po.Vyzantos
 meVE.Aposticha1.mode = miscellanea_en_US_oca.misc.Mode1

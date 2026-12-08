@@ -589,8 +589,8 @@ meMA.Aposticha2.text = "Draw with joy, O people, ⁄ from the saving fountain, �
 
 meMA.Aposticha3.mode = miscellanea_en_US_oca.misc.Mode2
 meMA.Aposticha3.melody = he.a.m2_en_US_oca.heAU.OikosTouEfratha.notmetered
-meMA.Aposticha3.incipit = me.m01.d08_en_US_oca.meMA.AposGlory.incipit
-meMA.Aposticha3.text = me.m01.d08_en_US_oca.meMA.AposGlory.text
+meMA.Aposticha3.incipit = "The Enlightener…"
+meMA.Aposticha3.text = "The Enlightener has come! ⁄ Grace is revealed! ⁄ Redemption approaches! ⁄ The world has been illumined! ⁄⁄ Be filled with joy, O people!"
 
 meMA.AposGlory.poet = poets_en_US_oca.po.Anatoliou
 meMA.AposGlory.mode = miscellanea_en_US_oca.misc.Mode1
